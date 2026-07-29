@@ -4,8 +4,6 @@ description: >
   Competitor analysis and gap finding. Compares keyword targeting, metadata
   strategy, visual approaches, ratings, and identifies differentiation opportunities.
   Triggers on: "competitors", "competitor analysis", "gap analysis", "benchmark".
-user-invokable: true
-argument-hint: "<app-id> [--competitors id1,id2,id3]"
 ---
 
 # ASO Competitors — Competitive Intelligence

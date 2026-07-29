@@ -4,8 +4,6 @@ description: >
   Seasonal and trending keyword optimization. Identifies keyword opportunity
   windows, holiday calendars, metadata rotation strategy.
   Triggers on: "seasonal", "trending", "holiday", "seasonal keywords", "event keywords".
-user-invokable: true
-argument-hint: "<app-id> [--category CATEGORY]"
 ---
 
 # ASO Seasonal — Seasonal & Trending Optimization

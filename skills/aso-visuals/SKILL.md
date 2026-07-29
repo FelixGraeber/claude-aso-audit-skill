@@ -5,8 +5,6 @@ description: >
   videos. Evaluates composition, narrative flow, text readability, platform
   compliance, and conversion impact.
   Triggers on: "screenshots", "icon", "preview video", "visual assets".
-user-invokable: true
-argument-hint: "<app-id> [--platform ios|android]"
 ---
 
 # ASO Visuals — Visual Asset Analysis

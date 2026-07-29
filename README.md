@@ -10,7 +10,7 @@ Inspired by [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo
 
 - **Local-first**: run `/aso audit` inside your app project — auto-detects Fastlane metadata, Xcode, or Gradle and audits pre-submission metadata
 - **Remote audit**: run `/aso audit <app-id>` to audit any live listing or competitor
-- **14 specialized sub-skills**: audit, compliance, keywords, metadata, visuals, reviews, competitors, localization, A/B testing, technical, conversion, planning, launch, seasonal
+- **One audit router and 13 focused skills**: the root `aso` skill owns full audits; focused skills cover compliance, keywords, metadata, visuals, reviews, competitors, localization, A/B testing, technical, conversion, planning, launch, and seasonal work
 - **10 specialist agents**: the audit runs 7 core agents in parallel, adds localization when needed, then runs compliance as a final gate
 - **Platform-aware**: auto-detects iOS vs Android, applies correct rules (character limits, indexing behavior, A/B testing capabilities)
 - **Quality gates**: prevents bad recommendations (no keyword stuffing, respects char limits, iOS description not indexed)
@@ -81,7 +81,7 @@ Fastlane metadata provides the richest data (all store fields, all locales). Xco
 
 ```
 aso/SKILL.md              Main orchestrator (entry point)
-skills/aso-*/SKILL.md     14 specialized sub-skills
+skills/aso-*/SKILL.md     13 focused specialist skills
 agents/aso-*.md           10 specialist agents
 references/*.md           Platform specs, quality gates
 scripts/*.py              Python utilities (fetch, parse, validate)
@@ -95,12 +95,13 @@ The audit produces a weighted ASO Health Score:
 | Category | Weight |
 |----------|--------|
 | Keywords | 20% |
-| Metadata | 20% |
+| Metadata | 15% |
 | Visuals | 15% |
 | Reviews | 15% |
 | Competitive | 10% |
 | Technical | 10% |
 | Conversion | 10% |
+| Compliance | 5% |
 
 ## Extensions
 

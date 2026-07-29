@@ -5,8 +5,6 @@ description: >
   keyword extraction from reviews, theme clustering, rating distribution,
   developer response strategy.
   Triggers on: "reviews", "ratings", "sentiment", "review response".
-user-invokable: true
-argument-hint: "<app-id> [--count 50]"
 ---
 
 # ASO Reviews — Review & Rating Management

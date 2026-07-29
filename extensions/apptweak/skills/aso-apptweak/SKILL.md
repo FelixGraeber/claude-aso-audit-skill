@@ -4,8 +4,6 @@ description: >
   Live ASO data via AppTweak REST API. Keyword suggestions with volume/difficulty,
   app rankings, competitor analysis, review sentiment, and historical data.
   Requires AppTweak API key. Triggers on: "apptweak", "live data", "keyword volume".
-user-invokable: true
-argument-hint: "<command> <query> [--platform ios|android] [--country CODE]"
 ---
 
 # ASO AppTweak — Live Data Integration
