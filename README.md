@@ -1,5 +1,9 @@
 # claude-aso-audit-skill
 
+The public interface is consolidated into 5 skills: `aso`, `aso-listing`,
+`aso-creative`, `aso-market`, and `aso-release`. Detailed former specialist
+workflows remain available as internal `GUIDE.md` files.
+
 Claude ASO — App Store Optimization Skill Pack
 
 Comprehensive App Store Optimization skill pack for Claude-style skill and agent runtimes. Analyzes iOS App Store and Google Play listings across core ASO categories, producing an ASO Health Score (0-100) and prioritized action plan.

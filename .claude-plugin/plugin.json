@@ -7,19 +7,10 @@
   "entry_point": "aso/SKILL.md",
   "skills": [
     "aso/SKILL.md",
-    "skills/aso-keywords/SKILL.md",
-    "skills/aso-metadata/SKILL.md",
-    "skills/aso-visuals/SKILL.md",
-    "skills/aso-reviews/SKILL.md",
-    "skills/aso-competitors/SKILL.md",
-    "skills/aso-localization/SKILL.md",
-    "skills/aso-ab-testing/SKILL.md",
-    "skills/aso-technical/SKILL.md",
-    "skills/aso-conversion/SKILL.md",
-    "skills/aso-plan/SKILL.md",
-    "skills/aso-launch/SKILL.md",
-    "skills/aso-seasonal/SKILL.md",
-    "skills/aso-compliance/SKILL.md"
+    "skills/aso-listing/SKILL.md",
+    "skills/aso-creative/SKILL.md",
+    "skills/aso-market/SKILL.md",
+    "skills/aso-release/SKILL.md"
   ],
   "agents": [
     "agents/aso-keywords.md",

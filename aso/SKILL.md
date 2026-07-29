@@ -10,6 +10,20 @@ description: >
 
 # ASO — App Store Optimization Skill
 
+## Consolidated Skill Routing
+
+Use five public skills:
+
+- `aso`: full audit, orchestration, and strategy. For roadmap detail, read
+  `../skills/aso-plan/GUIDE.md`.
+- `aso-listing`: keywords, metadata, localization, and seasonal changes.
+- `aso-creative`: screenshots, video, conversion, and experiments.
+- `aso-market`: reviews and competitors.
+- `aso-release`: technical readiness, compliance, and launch.
+
+The former specialist files are internal `GUIDE.md` references. They preserve
+the detailed methods but do not appear as separate skills.
+
 Comprehensive ASO analysis for iOS App Store and Google Play apps. Works in two modes:
 
 1. **Local mode** (default): Run `/aso audit` inside an app project — auto-detects Fastlane metadata, Xcode project, or Gradle project and audits your pre-submission metadata.
