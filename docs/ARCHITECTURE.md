@@ -7,7 +7,7 @@ Layer 1: Main Skill (aso/SKILL.md)
   → Entry point, routing, platform detection, scoring methodology
 
 Layer 2: Sub-Skills (skills/aso-*/SKILL.md)
-  → 14 specialized skills, independently invocable
+  → 13 focused skills, independently invocable
 
 Layer 3: Agents (agents/aso-*.md)
   → 10 specialist agents
@@ -43,9 +43,9 @@ Auto-detect from input format:
 
 ## Scoring
 
-Weighted average of 7 category scores (0-100 each):
-- Keywords: 20%, Metadata: 20%, Visuals: 15%, Reviews: 15%
-- Competitive: 10%, Technical: 10%, Conversion: 10%
+Weighted average of 8 category scores (0-100 each):
+- Keywords: 20%, Metadata: 15%, Visuals: 15%, Reviews: 15%
+- Competitive: 10%, Technical: 10%, Conversion: 10%, Compliance: 5%
 
 ## Extension System
 

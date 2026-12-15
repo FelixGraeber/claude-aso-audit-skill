@@ -4,8 +4,6 @@ description: >
   Technical ASO factors analysis. Android Vitals, app size, crash rates,
   update frequency, category selection, content rating impact.
   Triggers on: "technical ASO", "Android Vitals", "app size", "crash rate", "update frequency".
-user-invokable: true
-argument-hint: "<app-id>"
 ---
 
 # ASO Technical — Technical Health Analysis

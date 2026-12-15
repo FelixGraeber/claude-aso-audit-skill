@@ -4,8 +4,6 @@ description: >
   Strategic ASO planning with category-specific templates. 4-phase roadmap,
   keyword strategy design, metadata roadmap, visual improvement plan.
   Triggers on: "ASO plan", "ASO strategy", "ASO roadmap", "ASO plan".
-user-invokable: true
-argument-hint: "<category> [--app-id ID]"
 ---
 
 # ASO Plan — Strategic ASO Planning

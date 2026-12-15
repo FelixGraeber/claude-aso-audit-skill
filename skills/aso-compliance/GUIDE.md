@@ -7,8 +7,6 @@ description: >
   ASO recommendations from other agents.
   Triggers on: "compliance", "policy check", "guidelines", "store policies",
   "review guidelines", "will this get rejected", "is this allowed".
-user-invokable: true
-argument-hint: "[app-id] [--platform ios|android]"
 ---
 
 # ASO Compliance — Store Policy Checker

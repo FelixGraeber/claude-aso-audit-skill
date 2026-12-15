@@ -4,8 +4,6 @@ description: >
   Metadata optimization for iOS and Android app listings. Per-field scoring,
   character limit validation, keyword placement analysis, and rewrite suggestions.
   Triggers on: "metadata", "title", "subtitle", "description", "optimize listing".
-user-invokable: true
-argument-hint: "<app-id> [--platform ios|android]"
 ---
 
 # ASO Metadata — Metadata Optimization

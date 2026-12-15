@@ -5,8 +5,6 @@ description: >
   elements, screenshot narrative, social proof signals, and psychology-based
   messaging to maximize install rate.
   Triggers on: "conversion", "install rate", "CRO", "conversion rate".
-user-invokable: true
-argument-hint: "<app-id>"
 ---
 
 # ASO Conversion — Conversion Rate Optimization

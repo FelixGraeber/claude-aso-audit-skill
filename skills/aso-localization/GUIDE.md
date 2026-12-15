@@ -4,8 +4,6 @@ description: >
   Multi-locale ASO optimization. Per-locale keyword research, cultural adaptation,
   cross-localization strategy, CJK-specific considerations.
   Triggers on: "localization", "localize", "translation", "multi-locale", "international".
-user-invokable: true
-argument-hint: "<app-id> [--locales en,de,ja,es]"
 ---
 
 # ASO Localization — International Optimization

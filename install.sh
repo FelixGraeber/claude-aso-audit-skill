@@ -35,6 +35,15 @@ for skill_dir in "$SCRIPT_DIR"/skills/aso-*/; do
     cp -r "$skill_dir"/* "$SKILL_DIR/$skill_name/"
 done
 
+# Remove obsolete public entrypoints from upgrades. Their GUIDE.md files remain
+# installed and are routed through the five consolidated skills.
+for legacy_skill in \
+    aso-keywords aso-metadata aso-localization aso-seasonal \
+    aso-visuals aso-conversion aso-ab-testing aso-reviews aso-competitors \
+    aso-technical aso-compliance aso-launch aso-plan; do
+    rm -f "$SKILL_DIR/$legacy_skill/SKILL.md"
+done
+
 # Copy agents
 echo "Installing agents..."
 cp "$SCRIPT_DIR"/agents/aso-*.md "$AGENT_DIR/"

@@ -1,15 +1,28 @@
 ---
 name: aso
 description: >
-  Comprehensive App Store Optimization for iOS and Android apps. Full listing
-  audits with parallel subagents, keyword research, metadata optimization,
-  visual asset analysis, review management, competitor intelligence,
-  localization, A/B testing, technical ASO, and conversion rate optimization.
-user-invokable: true
-argument-hint: "[command] [app-id-or-url]"
+  Route or run comprehensive App Store Optimization work for iOS and Android.
+  Use for full listing audits, multi-area ASO requests, or when the user does
+  not name a more specific ASO task. Covers keyword research, metadata,
+  visuals, reviews, competitors, localization, testing, technical health,
+  compliance, conversion, launch planning, and seasonal optimization.
 ---
 
 # ASO — App Store Optimization Skill
+
+## Consolidated Skill Routing
+
+Use five public skills:
+
+- `aso`: full audit, orchestration, and strategy. For roadmap detail, read
+  `../skills/aso-plan/GUIDE.md`.
+- `aso-listing`: keywords, metadata, localization, and seasonal changes.
+- `aso-creative`: screenshots, video, conversion, and experiments.
+- `aso-market`: reviews and competitors.
+- `aso-release`: technical readiness, compliance, and launch.
+
+The former specialist files are internal `GUIDE.md` references. They preserve
+the detailed methods but do not appear as separate skills.
 
 Comprehensive ASO analysis for iOS App Store and Google Play apps. Works in two modes:
 
@@ -103,7 +116,9 @@ Parse the result to get structured listing data.
 Classify app from listing metadata. Load category-specific benchmarks.
 
 ### Step 3 — Parallel Subagent Dispatch
-Spawn these agents in parallel using the Agent tool:
+Run all applicable specialists in parallel when the harness supports
+delegation. Otherwise, load the corresponding specialist skills and run them
+sequentially. Do not continue to scoring until all applicable results return.
 
 | Agent | Focus |
 |-------|-------|
@@ -118,6 +133,17 @@ Spawn these agents in parallel using the Agent tool:
 
 Each agent receives the parsed listing JSON and returns a structured report with scores and findings.
 
+### Step 3.5 — Compliance Validation (sequential)
+
+After all specialists return, run `aso-compliance` with:
+
+1. The original listing metadata.
+2. All proposed metadata, keyword, visual, and conversion changes.
+
+Remove any recommendation that violates an Apple or Google policy. Replace it
+with a compliant alternative when possible. A policy violation is always a
+Critical action item, independent of its numeric score.
+
 ### Step 4 — Score Aggregation (sequential)
 
 Calculate weighted **ASO Health Score (0-100)**:
@@ -125,12 +151,13 @@ Calculate weighted **ASO Health Score (0-100)**:
 | Category | Weight |
 |----------|--------|
 | Keyword Optimization | 20% |
-| Metadata Quality | 20% |
+| Metadata Quality | 15% |
 | Visual Assets | 15% |
 | Reviews & Ratings | 15% |
 | Competitive Position | 10% |
 | Technical Health | 10% |
 | Conversion Signals | 10% |
+| Policy Compliance | 5% |
 
 ### Step 5 — Report Generation (sequential)
 
@@ -138,7 +165,7 @@ Generate two files:
 
 **ASO-AUDIT-REPORT.md**:
 - Executive summary (score, platform, category, top 3 issues, quick wins)
-- Per-category detailed findings
+- Per-category detailed findings, including policy compliance
 - Platform-specific notes
 
 **ASO-ACTION-PLAN.md**:
@@ -146,6 +173,11 @@ Generate two files:
 - **High**: Poor screenshot narrative, no preview video, low review velocity
 - **Medium**: Localization gaps, A/B test opportunities, secondary keyword misses
 - **Low**: Seasonal optimization, minor copy improvements, icon A/B test
+
+End with a short user summary of no more than 40 lines. Include the score,
+platform, category, category breakdown, exactly three top issues, three to five
+quick wins, and paths to both report files. Use only these status words:
+Excellent, Good, Needs Work, Poor, Critical.
 
 ## Quality Gates
 
@@ -182,9 +214,14 @@ These rules are ALWAYS enforced — never recommend violations:
 | Developer Name | variable | YES (low) | Branding |
 | What's New | 500 chars | NO | Shorter than iOS |
 
-## Available Tools
+## Capability Fallbacks
 
-All skills can use: Read, Bash, Write, Glob, Grep, WebFetch, Agent
+- If delegation is unavailable, run specialist instructions sequentially.
+- If browser or network access is unavailable, use local metadata and mark live
+  listing, review, and competitor evidence as unavailable.
+- If an app cannot be found, report the accepted identifier formats.
+- If data is partial, score only supported categories and label the result
+  partial. Do not infer missing evidence.
 
 ## Reference Files
 

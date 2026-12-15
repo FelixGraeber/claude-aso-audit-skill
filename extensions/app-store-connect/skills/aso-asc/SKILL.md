@@ -4,8 +4,6 @@ description: >
   Apple App Store Connect API integration. Fetch iOS app metadata, reviews,
   ratings, and version info directly from App Store Connect.
   Requires API key. Triggers on: "app store connect", "asc".
-user-invokable: true
-argument-hint: "<command> <app-id> [--locale LOCALE]"
 ---
 
 # ASO App Store Connect — Apple API Integration

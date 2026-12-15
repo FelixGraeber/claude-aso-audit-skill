@@ -5,8 +5,6 @@ description: >
   soft launch, day-1 optimization, review solicitation, and post-launch
   monitoring plan.
   Triggers on: "launch", "pre-launch", "new app", "launch day", "soft launch".
-user-invokable: true
-argument-hint: "<app-id-or-name> [--launch-date DATE]"
 ---
 
 # ASO Launch — Launch Strategy

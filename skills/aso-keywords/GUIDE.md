@@ -5,8 +5,6 @@ description: >
   difficulty, search volume, relevance, and optimal placement across metadata
   fields. Platform-aware indexing rules.
   Triggers on: "keywords", "keyword research", "keyword strategy", "search terms".
-user-invokable: true
-argument-hint: "<seed-keywords> [--platform ios|android] [--app-id ID]"
 ---
 
 # ASO Keywords — Keyword Research & Strategy

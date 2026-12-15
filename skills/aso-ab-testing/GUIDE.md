@@ -5,8 +5,6 @@ description: >
   Store Listing Experiments. Hypothesis design, variant creation, statistical
   significance guidance.
   Triggers on: "A/B test", "experiment", "PPO", "product page optimization", "store listing experiments".
-user-invokable: true
-argument-hint: "<app-id> [--element icon|screenshots|description]"
 ---
 
 # ASO A/B Testing — Experimentation

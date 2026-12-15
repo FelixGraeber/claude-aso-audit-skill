@@ -73,8 +73,7 @@ Requires Apple Developer Program membership and API key.
 <skills-home parent>/
 ├── skills/
 │   ├── aso/              # Main skill + references + scripts
-│   ├── aso-audit/        # Sub-skills
-│   ├── aso-keywords/
+│   ├── aso-keywords/     # Focused specialist skills
 │   ├── aso-metadata/
 │   └── ...
 └── agents/
